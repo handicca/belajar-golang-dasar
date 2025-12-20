@@ -45,4 +45,63 @@ func main() {
 	fmt.Println("\nConstant:")
 	const birthYear = 2004
 	fmt.Println("Birth Year:", birthYear)
+
+	// Konversi Tipe Data - Casting
+	fmt.Println("\nType Casting:")
+	var nilai32 int32 = 32768
+	var nilai64 int64 = int64(nilai32)
+	// var nilai16 int16 = int16(nilai32) // Akan error karena melebihi batas tipe data
+	fmt.Println("nilai32:", nilai32)
+	fmt.Println("nilai64:", nilai64)
+
+	var fullName = "Handika Syam"
+	var a = fullName[1]
+	var aString = string(a)
+	fmt.Println(aString)
+
+	// Type Declaration
+	fmt.Println("\nType Declaration:")
+	type NoKTP string
+	var KTPHandika NoKTP = "1123213211322"
+	var contoh string = "23232323233"
+	var KTPContoh NoKTP = NoKTP(contoh)
+	fmt.Println("No KTP Handika:", KTPHandika)
+	fmt.Println("No KTP Contoh:", KTPContoh)
+
+	// Math Operations
+	fmt.Println("\nMath Operations:")
+	var a1 = 10
+	var b1 = 3
+	fmt.Println("a1 + b1 =", a1+b1)
+	fmt.Println("a1 - b1 =", a1-b1)
+	fmt.Println("a1 * b1 =", a1*b1)
+	fmt.Println("a1 / b1 =", a1/b1)
+	fmt.Println("a1 % b1 =", a1%b1)
+
+	// Augmented Assignment
+	fmt.Println("\nAugmented Assignment:")
+	var a2 = 10
+	a2 += 10
+	fmt.Println("a2 after a2 += 10:", a2)
+	a2 -= 5
+	fmt.Println("a2 after a2 -= 5:", a2)
+	a2 *= 2
+	fmt.Println("a2 after a2 *= 2:", a2)
+	a2 /= 3
+	fmt.Println("a2 after a2 /= 3:", a2)
+	a2 %= 4
+	fmt.Println("a2 after a2 %= 4:", a2)
+
+	// Unary Operator
+	fmt.Println("\nUnary Operator:")
+	var a3 = 10
+	a3++
+	fmt.Println("a3 after a3++:", a3)
+	a3--
+	fmt.Println("a3 after a3--:", a3)
+
+	var negative = -100
+	var positive = +100
+	fmt.Println("negative:", negative)
+	fmt.Println("positive:", positive)
 }
