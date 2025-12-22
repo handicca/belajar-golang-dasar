@@ -121,4 +121,22 @@ func main() {
 	fmt.Println("true && false:", true && false)
 	fmt.Println("true || false:", true || false)
 	fmt.Println("!true:", !true)
+
+	// Tipe Data Array
+	fmt.Println("\nArray Type Data:")
+	var names [3]string
+	names[0] = "Eleanor"
+	names[1] = "D"
+	names[2] = "Edelweiss"
+	fmt.Println("Names:", names)
+	fmt.Println("First Name:", names[0])
+	fmt.Println("Array Length:", len(names))
+
+	// Membuat Array secara langsung
+	var values = [3]int{10, 20, 30}
+	fmt.Println("Values:", values)
+
+	// Array tanpa deklarasi panjang (length)
+	var fruits = [...]string{"Apple", "Banana", "Cherry"}
+	fmt.Println("Fruits:", fruits)
 }
