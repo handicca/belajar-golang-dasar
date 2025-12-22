@@ -104,4 +104,21 @@ func main() {
 	var positive = +100
 	fmt.Println("negative:", negative)
 	fmt.Println("positive:", positive)
+
+	// Operator Perbandingan
+	fmt.Println("\nComparison Operators:")
+	var a4 = 10
+	var b4 = 20
+	fmt.Println("a4 == b4:", a4 == b4)
+	fmt.Println("a4 != b4:", a4 != b4)
+	fmt.Println("a4 < b4:", a4 < b4)
+	fmt.Println("a4 > b4:", a4 > b4)
+	fmt.Println("a4 <= b4:", a4 <= b4)
+	fmt.Println("a4 >= b4:", a4 >= b4)
+
+	// Operator Logika
+	fmt.Println("\nLogical Operators")
+	fmt.Println("true && false:", true && false)
+	fmt.Println("true || false:", true || false)
+	fmt.Println("!true:", !true)
 }
